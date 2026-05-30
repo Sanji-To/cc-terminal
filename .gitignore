@@ -1,0 +1,5 @@
+.build/
+CCTerminal.app/
+*.xcodeproj/
+*.xcworkspace/
+.brew/
